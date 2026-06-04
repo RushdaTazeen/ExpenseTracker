@@ -1,0 +1,26 @@
+Project Name: Expense Tracker (CSV/JSON)
+
+Intern ID: CITS3169
+Full Name: Shaik.Nousheen sunaina
+No. of Weeks: 4
+Project Scope:
+This project helps users record, manage and track daily expenses.
+Data is stored in CSV and JSON formats.
+
+Features:
+- Add Expense
+- View Expenses
+- Delete Expense
+- Monthly Summary
+- CSV Storage
+- JSON Storage
+
+Technologies Used:
+- Python
+- CSV Module
+- JSON Module
+
+How to Run:
+1. Open terminal
+2. Run:
+   python expense_tracker.py
