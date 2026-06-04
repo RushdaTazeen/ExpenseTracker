@@ -1,0 +1,14 @@
+[
+    {
+        "Date": "2026-06-04",
+        "Category": "Transport",
+        "Amount": 120.0,
+        "Description": "Bus fare"
+    },
+    {
+        "Date": "2026-06-04",
+        "Category": "shopping",
+        "Amount": 1500.0,
+        "Description": "new shoes"
+    }
+]
