@@ -1,8 +1,8 @@
 Project Name: Expense Tracker (CSV/JSON)
 
-Intern ID: CITS3169
-Full Name: Shaik.Nousheen sunaina
-No. of Weeks: 4
+Intern ID: CITS8854
+Full Name: Rushda Tazeen
+No. of Weeks: 12
 Project Scope:
 This project helps users record, manage and track daily expenses.
 Data is stored in CSV and JSON formats.
